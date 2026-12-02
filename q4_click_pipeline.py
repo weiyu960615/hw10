@@ -15,7 +15,7 @@ def select_clicks(raw_clicks, min_clicks=10):
     return (numbers, qualified)
 
 
-student_id = input("請輸入完整學號：").strip().upper()
+student_id = "D1483966".strip().upper()
 tail = student_id[-3:]
 a = int(student_id[-3])
 b = int(student_id[-2])
